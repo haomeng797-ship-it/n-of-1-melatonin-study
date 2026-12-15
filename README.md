@@ -2,7 +2,7 @@
 
 *A 70-day N-of-1 characterization with a nightly melatonin probe.*
 
-*Revised manuscript submitted to the Journal for Person-Oriented Research*
+*Accepted for publication in the Journal for Person-Oriented Research*
 
 A 70-day single-subject self-experiment that asks whether nightly melatonin predicts
 daily affective state, framing the individual as a dynamical system and treating
@@ -19,7 +19,7 @@ model; idiographic; personal science; intensive longitudinal data; affect dynami
 
 ## Manuscript
 
-The manuscript is under review at the Journal for Person-Oriented Research. The scripts,
+The manuscript has been accepted for publication in the Journal for Person-Oriented Research. The scripts,
 outputs and figures in this repository correspond to the revised version.
 
 ## Repository layout
@@ -90,6 +90,6 @@ day before, stay in the archived log and are excluded from every analysis.
 
 Released under [CC-BY 4.0](LICENSE).
 
-> Meng, M. (2026). *What organizes daily affect in one person: A 70-day N-of-1
-> characterization with a nightly melatonin probe.* Manuscript submitted for publication.
+> Meng, M. (in press). What organizes daily affect in one person: A 70-day N-of-1
+> characterization with a nightly melatonin probe. *Journal for Person-Oriented Research*.
 > https://github.com/haomeng797-ship-it/n-of-1-melatonin-study
